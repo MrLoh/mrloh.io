@@ -10,6 +10,16 @@ personal: |
   I’m always happy to chat, swap ideas, or take on the occasional consulting project. Don't hesitate to get in touch!
 
 experiences:
+  - company: Counsel Health
+    logo: counsel.jpeg
+    linkedin: https://www.linkedin.com/company/counselhealth
+    location: Remote
+    positions:
+      - title: Software Engineer
+        start: '2026-07-07'
+    summary: >
+      I recently joined Counsel Health, a doctor-founded primary care provider building an AI-native, asynchronous care platform. On the AI Platform and Core Experience team, I work across the AI systems, domain models, and web and native experiences through which physician-backed medical guidance reaches patients, drawing on my background in explainable AI, regulated medical software, and consumer apps.
+
   - company: Orca DB
     logo: orca.jpeg
     linkedin: https://www.linkedin.com/company/orca-db
@@ -17,11 +27,12 @@ experiences:
     positions:
       - title: Head of Engineering
         start: '2025-09-22'
+        end: '2026-07-06'
       - title: Founding Engineer
         start: '2023-09-18'
         end: '2025-09-22'
     summary: >
-      In my latest role, I helped build a startup that makes machine learning models more transparent. We built an MLOps platform for retrieval-augmented classification models that achieved millisecond inference and gives full traceability of predictions to the training data that drives them. This enabled new approaches to data-centric online learning and training data optimization. In the process I learned a lot about embedding models, data-intensive backend systems, and how to build reliable agentic AI features.
+      At Orca, I helped build a startup that makes machine learning models more transparent. We built an MLOps platform for retrieval-augmented classification models that achieved millisecond inference and gives full traceability of predictions to the training data that drives them. This enabled new approaches to data-centric online learning and training data optimization. In the process I learned a lot about embedding models, data-intensive backend systems, and how to build reliable agentic AI features.
     details:
       - Led a team of 5 engineers building an MLOps platform for retrieval-augmented classifiers that improves models by tuning their training data, adapts online to drift without retraining, and traces every prediction back to the data behind it.
       - Architected low-latency model inference serving classifications at 100 QPS on a single GKE node with FastAPI and Milvus.
