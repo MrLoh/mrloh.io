@@ -288,7 +288,7 @@ export function Experiences({
 }) {
   return (
     <section className={className} id="experience">
-      <div className="mb-4 flex items-center justify-between gap-4">
+      <div className="mb-6 flex items-center justify-between gap-4">
         <h2 className="text-base font-extrabold text-zinc-800 uppercase dark:text-zinc-200">
           Experience
         </h2>
